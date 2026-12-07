@@ -1,4 +1,4 @@
-# Sarang Dimsum — Sistem Manajemen Toko
+# Sistem Manajemen Toko Makanan Online Sarang Dimsum
 
 Aplikasi web berbasis **PHP** dan **PostgreSQL** untuk mengelola operasional harian, katalog produk, data pelanggan, pencatatan pesanan, serta transaksi pembayaran pada usaha kuliner **Sarang Dimsum**.
 
