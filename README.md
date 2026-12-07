@@ -6,7 +6,7 @@ Aplikasi web berbasis **PHP** dan **PostgreSQL** untuk mengelola operasional har
 
 ## Proses Bisnis Utama
 
-Aplikasi ini mendigitalisasi alur **penjualan dan operasional pesanan makanan** dari berbagai kanal (*WhatsApp*, *GoFood*, dan *walk-in*), mulai dari pengelolaan stok varian produk (*Matang* & *Frozen*), pencatatan data pelanggan, pembuatan pesanan beserta rincian item secara transaksional, hingga pelunasan pembayaran.
+Aplikasi ini mendigitalisasi alur **penjualan dan operasional pesanan makanan** dari berbagai jalur, mulai dari pengelolaan stok varian produk, pencatatan data pelanggan, pembuatan pesanan beserta rincian item secara transaksional, hingga pelunasan pembayaran.
 
 ---
 
